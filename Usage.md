@@ -21,6 +21,8 @@ Go to `target` directory (folder), then switch to different profiles using the b
 
 ![image](https://user-images.githubusercontent.com/17825804/206714194-7b6259b8-0106-40e2-ab34-ab293a8fffae.png)
 
+![image](https://user-images.githubusercontent.com/17825804/206715631-5425bf10-be5a-4123-977d-d07e6f2fc411.png)
+
 ***
 
 ### Production profile
