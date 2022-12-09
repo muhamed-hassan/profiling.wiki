@@ -30,3 +30,5 @@ Go to `target` directory (folder), then switch to different profiles using the b
 `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
 
 ![image](https://user-images.githubusercontent.com/17825804/206714342-3ea95f7c-f430-4fca-a326-d75f97b75d2e.png)
+
+![image](https://user-images.githubusercontent.com/17825804/206715795-42aa1da1-5d80-43a7-9bae-e6446eedcef1.png)
