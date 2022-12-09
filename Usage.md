@@ -17,6 +17,8 @@ Go to `target` directory (folder), then switch to different profiles using the b
 
 `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
 
+![image](https://user-images.githubusercontent.com/17825804/206714194-7b6259b8-0106-40e2-ab34-ab293a8fffae.png)
+
 ***
 
 ### Production profile
