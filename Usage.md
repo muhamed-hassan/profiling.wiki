@@ -1,5 +1,7 @@
 **`Hint:`** profiling-1.0.jar => [artifcatId](https://github.com/muhamed-hassan/profiling/blob/master/pom.xml#L15) + "-" + [version](https://github.com/muhamed-hassan/profiling/blob/master/pom.xml#L16) + ".jar"
 
+**`Hint:`** To launch the app via an IDE, then you have to configure JVM options in the IDE. Finally launch the app using the main().
+
 `./mvnw clean package`
 
 Go to `target` directory (folder), then switch to different profiles using the below mechanisms 
