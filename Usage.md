@@ -1,3 +1,5 @@
+**`Hint:`** profiling-1.0.jar => [artifcatId](https://github.com/muhamed-hassan/profiling/blob/master/pom.xml#L15) + "-" + [version](https://github.com/muhamed-hassan/profiling/blob/master/pom.xml#L16) + ".jar"
+
 `./mvnw clean package`
 
 Go to `target` directory (folder), then switch to different profiles using the below mechanisms 
