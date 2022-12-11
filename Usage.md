@@ -4,7 +4,7 @@
 
 `./mvnw clean package`
 
-Go to `target` directory (folder), then switch to different profiles using the below mechanisms 
+Go (**`CD -> Change Directory`**) to `target` directory (folder), then switch to different profiles using the below mechanisms 
 
 ***
 ***
