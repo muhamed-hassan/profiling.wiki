@@ -15,9 +15,7 @@ Go (**`CD -> Change Directory`**) to `target` directory (folder), then switch to
 
 `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
 
-![image](https://user-images.githubusercontent.com/17825804/206713979-d4ad6b2b-d8d7-4665-8d56-10a71b6d4a7a.png)
-
-![image](https://user-images.githubusercontent.com/17825804/206715414-ef806660-3574-41b3-bedc-e4969561967e.png)
+**Expected Output:** `{"activeProfile":"local","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://localhost:<DB_PORT>/<DB_NAME>"}`
 
 ***
 
@@ -25,9 +23,7 @@ Go (**`CD -> Change Directory`**) to `target` directory (folder), then switch to
 
 `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
 
-![image](https://user-images.githubusercontent.com/17825804/206714194-7b6259b8-0106-40e2-ab34-ab293a8fffae.png)
-
-![image](https://user-images.githubusercontent.com/17825804/206715631-5425bf10-be5a-4123-977d-d07e6f2fc411.png)
+**Expected Output:** `{"activeProfile":"testing","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}`
 
 ***
 
@@ -35,6 +31,4 @@ Go (**`CD -> Change Directory`**) to `target` directory (folder), then switch to
 
 `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
 
-![image](https://user-images.githubusercontent.com/17825804/206714342-3ea95f7c-f430-4fca-a326-d75f97b75d2e.png)
-
-![image](https://user-images.githubusercontent.com/17825804/206715795-42aa1da1-5d80-43a7-9bae-e6446eedcef1.png)
+**Expected Output:** `{"activeProfile":"production","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_PRODUCTION_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}`
