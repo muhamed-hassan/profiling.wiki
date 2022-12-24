@@ -6,6 +6,8 @@
 
 Go (**`CD -> Change Directory`**) to `target` directory (folder), then switch to different profiles using the below mechanisms 
 
+**Used CURL Command**: `curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources`
+
 ***
 ***
 
