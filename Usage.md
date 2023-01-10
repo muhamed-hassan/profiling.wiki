@@ -19,24 +19,30 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 ***
 ***
 
-### Local profile
+### Local profile: 
 
-`java -jar -Dspring.profiles.active=local profiling-1.0.jar`
-
-**Expected Output:** `{"activeProfile":"local","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://localhost:<DB_PORT>/<DB_NAME>"}`
-
-***
-
-### Testing profile
-
-`java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
-
-**Expected Output:** `{"activeProfile":"testing","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}`
+```
+java -jar -Dspring.profiles.active=local profiling-1.0.jar
+..
+{"activeProfile":"local","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://localhost:<DB_PORT>/<DB_NAME>"}
+```
 
 ***
 
-### Production profile
+### Testing profile:
 
-`java -jar -Dspring.profiles.active=production profiling-1.0.jar`
+```
+java -jar -Dspring.profiles.active=testing profiling-1.0.jar
+..
+{"activeProfile":"testing","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
+```
 
-**Expected Output:** `{"activeProfile":"production","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_PRODUCTION_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}`
+***
+
+### Production profile:
+
+```
+java -jar -Dspring.profiles.active=production profiling-1.0.jar
+..
+{"activeProfile":"production","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_PRODUCTION_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
+```
