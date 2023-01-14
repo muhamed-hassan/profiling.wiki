@@ -4,7 +4,7 @@
 
 * You have to configure JVM options in the IDE `if you want` to launch the app using it. Finally launch the app using the [**`main()`**](https://github.com/muhamed-hassan/profiling/blob/master/src/main/java/com/poc/Launcher.java)
 
-* Generate the deployable package: `./mvnw clean package`
+* Generate the deployable package [packageName.jar]: `./mvnw clean package`
 
 * Go (**[`CD -> Change Directory`](https://linuxcommand.org/lc3_man_pages/cdh.html)**) to `target` directory (folder), then switch to different profiles using the below mechanisms 
 
