@@ -11,7 +11,7 @@
 ***
 ***
 
-### Local profile: 
+# Local profile: 
 
 Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
 
@@ -29,7 +29,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ***
 
-### Testing profile:
+# Testing profile:
 
 Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
 
@@ -47,7 +47,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ***
 
-### Production profile:
+# Production profile:
 
 Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
 
