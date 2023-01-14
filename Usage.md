@@ -1,6 +1,9 @@
 **`Hint:`** 
 
 * You have to configure JVM options in the IDE `if you want` to launch the app using it. Finally launch the app using the [**`main()`**](https://github.com/muhamed-hassan/profiling/blob/master/src/main/java/com/poc/Launcher.java)
+  - Example: 
+![image](https://user-images.githubusercontent.com/17825804/212466651-50978ab3-4e45-46b1-8fbc-fdd55e005744.png)
+
 
 * Deployable package => profiling-1.0.jar
   - To generate the deployable package [packageName.jar] you need to run: `./mvnw clean package`
