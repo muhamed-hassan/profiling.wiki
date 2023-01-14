@@ -1,4 +1,4 @@
-**`Hint:`** 
+# `Instructions:`
 
 * You have to configure JVM options in the IDE `if you want` to launch the app using it. Finally launch the app using the [**`main()`**](https://github.com/muhamed-hassan/profiling/blob/master/src/main/java/com/poc/Launcher.java)
   - Example: 
@@ -48,6 +48,12 @@ Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.pro
 > **Endpoint request example:** 
 
 ```
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
+```
+
+> **Endpoint response example:** 
+
+```
 > GET /v1/resources HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
@@ -60,12 +66,6 @@ Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.pro
 < Transfer-Encoding: chunked
 < Date: Sat, 14 Jan 2023 09:52:55 GMT
 < {"activeProfile":"testing","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
-```
-
-> **Endpoint response example:** 
-
-```
-{"activeProfile":"testing","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
 ```
 
 ***
