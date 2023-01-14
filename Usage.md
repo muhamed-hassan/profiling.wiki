@@ -4,9 +4,10 @@
   - Example: 
 ![image](https://user-images.githubusercontent.com/17825804/212466651-50978ab3-4e45-46b1-8fbc-fdd55e005744.png)
 
-
 * Deployable package => profiling-1.0.jar
-  - To generate the deployable package [packageName.jar] you need to run: `./mvnw clean package`
+  - To generate the deployable package [packageName.jar] you need to run: 
+    - [Maven Wrapper](https://maven.apache.org/wrapper/) => `./mvnw clean package`
+    - [Maven](https://en.wikipedia.org/wiki/Apache_Maven) => `./mvn clean package`
   - Go (**[`CD -> Change Directory`](https://linuxcommand.org/lc3_man_pages/cdh.html)**) to `target` directory (folder), then switch to different profiles using the below mechanisms 
 
 ***
