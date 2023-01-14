@@ -1,6 +1,6 @@
 **`Hint:`** 
 
-* profiling-1.0.jar => [artifcatId](https://github.com/muhamed-hassan/profiling/blob/master/pom.xml#L15) + "-" + [version](https://github.com/muhamed-hassan/profiling/blob/master/pom.xml#L16) + ".jar"
+* profiling-1.0.jar => `artifcatId`
 
 * You have to configure JVM options in the IDE `if you want` to launch the app using it. Finally launch the app using the [**`main()`**](https://github.com/muhamed-hassan/profiling/blob/master/src/main/java/com/poc/Launcher.java)
 
