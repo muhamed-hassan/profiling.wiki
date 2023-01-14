@@ -9,6 +9,11 @@
 * Go (**[`CD -> Change Directory`](https://linuxcommand.org/lc3_man_pages/cdh.html)**) to `target` directory (folder), then switch to different profiles using the below mechanisms 
 
 ***
+***
+
+### Local profile: 
+
+Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
@@ -16,14 +21,9 @@
 curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
 ```
 
-***
-***
-
-### Local profile: 
+> **Endpoint response example:** 
 
 ```
-java -jar -Dspring.profiles.active=local profiling-1.0.jar
-..
 {"activeProfile":"local","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://localhost:<DB_PORT>/<DB_NAME>"}
 ```
 
@@ -31,9 +31,17 @@ java -jar -Dspring.profiles.active=local profiling-1.0.jar
 
 ### Testing profile:
 
+Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
+
+> **Endpoint request example:** 
+
 ```
-java -jar -Dspring.profiles.active=testing profiling-1.0.jar
-..
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
+```
+
+> **Endpoint response example:** 
+
+```
 {"activeProfile":"testing","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
 ```
 
@@ -41,8 +49,16 @@ java -jar -Dspring.profiles.active=testing profiling-1.0.jar
 
 ### Production profile:
 
+Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
+
+> **Endpoint request example:** 
+
 ```
-java -jar -Dspring.profiles.active=production profiling-1.0.jar
-..
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
+```
+
+> **Endpoint response example:** 
+
+```
 {"activeProfile":"production","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_PRODUCTION_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
 ```
