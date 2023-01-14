@@ -24,7 +24,18 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 > **Endpoint response example:** 
 
 ```
-{"activeProfile":"local","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://localhost:<DB_PORT>/<DB_NAME>"}
+> GET /v1/resources HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: application/json
+>
+
+< HTTP/1.1 200 OK
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 14 Jan 2023 09:51:48 GMT
+< {"activeProfile":"local","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://localhost:<DB_PORT>/<DB_NAME>"}
 ```
 
 ***
@@ -36,7 +47,18 @@ Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.pro
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
+> GET /v1/resources HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: application/json
+>
+
+< HTTP/1.1 200 OK
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 14 Jan 2023 09:52:55 GMT
+< {"activeProfile":"testing","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
 ```
 
 > **Endpoint response example:** 
@@ -60,5 +82,16 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 > **Endpoint response example:** 
 
 ```
-{"activeProfile":"production","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_PRODUCTION_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
+> GET /v1/resources HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: application/json
+>
+
+< HTTP/1.1 200 OK
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 14 Jan 2023 09:53:47 GMT
+< {"activeProfile":"production","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_PRODUCTION_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
 ```
