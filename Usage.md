@@ -1,6 +1,7 @@
 # `Instructions:`
 
 * You have to configure [JVM](https://en.wikipedia.org/wiki/Java_virtual_machine) options in the IDE `if you want` to launch the app using it. Finally launch the app using the [**`main()`**](https://github.com/muhamed-hassan/profiling/blob/master/src/main/java/com/poc/Launcher.java)
+
 ![image](https://user-images.githubusercontent.com/17825804/214268335-be370918-9811-4d0c-b5d8-47399ecd8f25.png)
 ![image](https://user-images.githubusercontent.com/17825804/212466651-50978ab3-4e45-46b1-8fbc-fdd55e005744.png)
 
