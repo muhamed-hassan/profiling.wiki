@@ -1,4 +1,8 @@
-### [`Reference`](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#features.external-config)
+### References upon need:
+
+* [7.2. Externalized Configuration](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#features.external-config)
+
+* [7.3. Profiles](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#features.profiles)
 
 ***
 
