@@ -7,7 +7,7 @@
 * Deployable package => profiling-1.0.jar
   - To generate the deployable package [packageName.jar] you need to run: 
     - [Maven Wrapper](https://maven.apache.org/wrapper/) => `./mvnw clean package`
-    - [Maven](https://en.wikipedia.org/wiki/Apache_Maven) => `./mvn clean package`
+    - [Maven](https://en.wikipedia.org/wiki/Apache_Maven) => `mvn clean package`
   - Go (**[`CD -> Change Directory`](https://linuxcommand.org/lc3_man_pages/cdh.html)**) to `target` directory (folder), then switch to different profiles using the below mechanisms 
 
 ***
