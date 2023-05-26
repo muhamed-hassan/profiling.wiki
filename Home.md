@@ -10,4 +10,4 @@
 
 ***
 
-To get more visibility, you can use this awesome 😍 command_line-tool [CURL](https://curl.se/docs/manpage.html)
+To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
