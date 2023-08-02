@@ -17,3 +17,13 @@ Parameter to be sent during app bootup `-Dspring.profiles.active=<targetDeloymen
 ***
 
 [Template of a Dockerfile](https://github.com/muhamed-hassan/profiling/blob/master/dockerization/Dockerfile) for java apps to be used according to the use case on hand.
+
+***
+
+### How to [build a docker image](https://docs.docker.com/engine/reference/commandline/build/):
+
+`docker build -t <imageName>:<tagNumber> <locationOfDockerfile>`
+
+`<locationOfDockerfile>` is replaced with `. DOT` means the root directory of the project where the Dockerfile resides. So you need to point to this location on executing this command.
+
+
