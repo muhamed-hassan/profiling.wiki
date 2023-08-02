@@ -10,6 +10,8 @@
 
 * [7.3. Profiles](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#features.profiles)
 
+* [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+
 * [Software Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 
 ***
