@@ -34,4 +34,6 @@ Parameter to be sent during app bootup `-Dspring.profiles.active=<targetDeloymen
 
 This is useful for debugging purposes, but in action you run them using the support of [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) commands in both testing and production environment.
 
+[Sample](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) of Kubernetes-commands in action.
+
 
