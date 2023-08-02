@@ -36,4 +36,10 @@ This is useful for debugging purposes, but in action you run them using the supp
 
 [Sample](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) of Kubernetes-commands in action.
 
+***
+***
+
+![236137809-7199aeda-6b53-4c68-b196-287c42fc8f49](https://github.com/muhamed-hassan/profiling/assets/17825804/6c5d16bc-ba3e-4a18-90fc-2759a844ea09)
+
+![236137830-62cce1b8-4ae6-448b-8887-85bfc403abe5](https://github.com/muhamed-hassan/profiling/assets/17825804/5ef5a1e9-c6bd-4775-b57e-8f8efdf618d0)
 
