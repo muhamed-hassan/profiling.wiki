@@ -26,4 +26,12 @@ Parameter to be sent during app bootup `-Dspring.profiles.active=<targetDeloymen
 
 `<locationOfDockerfile>` is replaced with `. DOT` means the root directory of the project where the Dockerfile resides. So you need to point to this location on executing this command.
 
+***
+
+### How to [run a docker image](https://docs.docker.com/engine/reference/commandline/run/):
+
+`docker run --name <containerName> -it <imageName>:<tagNumber>`
+
+This is useful for debugging purposes, but in action you run them using the support of [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) commands in both testing and production environment.
+
 
