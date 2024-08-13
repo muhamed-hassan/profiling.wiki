@@ -30,7 +30,7 @@ Parameter to be sent during app bootup `-Dspring.profiles.active=<targetDeloymen
 
 ### How to [run a docker image](https://docs.docker.com/engine/reference/commandline/run/):
 
-`docker run --name <containerName> -it <imageName>:<tagNumber>`
+`docker run --name <containerName> -d -p HOST_PORT:CONTAINER_PORT <imageName>:<tagNumber>`
 
 This is useful for debugging purposes, but in action you run them using the support of [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) commands in both testing and production environment.
 
