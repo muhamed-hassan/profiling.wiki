@@ -12,7 +12,7 @@ Just add a [Dockerfile](https://docs.docker.com/engine/reference/builder/) to th
 
 ***
 
-Parameter to be sent during app bootup `-Dspring.profiles.active=<targetDeloymentEnvironment>`
+Parameter to be sent during app bootup `-Dspring.profiles.active=${TARGET_DEPLOYMENT_ENVIRONMENT}`
 
 ***
 
@@ -30,7 +30,7 @@ Parameter to be sent during app bootup `-Dspring.profiles.active=<targetDeloymen
 
 ### How to [run a standalone docker image](https://docs.docker.com/engine/reference/commandline/run/):
 
-`docker run --name <containerName> -d -p HOST_PORT:CONTAINER_PORT -e SPRING_PROFILES_ACTIVE=[testing|production] <imageName>:<tagNumber>`
+`docker run --name <containerName> -d -p HOST_PORT:CONTAINER_PORT --build-arg TARGET_DEPLOYMENT_ENVIRONMENT=[testing|production] <imageName>:<tagNumber>`
 
 In action you run them using the support of [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) commands in both testing and production environment.
 
