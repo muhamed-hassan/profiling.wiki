@@ -12,7 +12,7 @@ Just add a [Dockerfile](https://docs.docker.com/engine/reference/builder/) to th
 
 ***
 
-Parameter to be sent during app bootup `-Dspring.profiles.active=${TARGET_DEPLOYMENT_ENVIRONMENT}`
+Parameter to be sent during building the image `-Dspring.profiles.active=${TARGET_DEPLOYMENT_ENVIRONMENT}`
 
 ***
 
@@ -22,7 +22,7 @@ Parameter to be sent during app bootup `-Dspring.profiles.active=${TARGET_DEPLOY
 
 ### How to [build a docker image](https://docs.docker.com/engine/reference/commandline/build/):
 
-`docker build -t <imageName>:<tagNumber> <locationOfDockerfile>`
+`docker build -t <imageName>:<tagNumber> --build-arg TARGET_DEPLOYMENT_ENVIRONMENT=[testing|production] <locationOfDockerfile>`
 
 `<locationOfDockerfile>` is replaced with `. DOT` means the root directory of the project where the Dockerfile resides. So you need to point to this location on executing this command.
 
@@ -30,7 +30,7 @@ Parameter to be sent during app bootup `-Dspring.profiles.active=${TARGET_DEPLOY
 
 ### How to [run a standalone docker image](https://docs.docker.com/engine/reference/commandline/run/):
 
-`docker run --name <containerName> -d -p HOST_PORT:CONTAINER_PORT --build-arg TARGET_DEPLOYMENT_ENVIRONMENT=[testing|production] <imageName>:<tagNumber>`
+`docker run --name <containerName> -d -p HOST_PORT:CONTAINER_PORT <imageName>:<tagNumber>`
 
 In action you run them using the support of [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) commands in both testing and production environment.
 
