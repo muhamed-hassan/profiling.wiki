@@ -31,3 +31,10 @@
 ***
 
 To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
+
+***
+***
+
+![sydney-sydney-and-bondi-tour-with-sydney-opera-house-tour-01](https://github.com/user-attachments/assets/f5f6dad3-3090-4650-ae7d-793f0a628bbe)
+
+
