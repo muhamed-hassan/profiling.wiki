@@ -1,3 +1,5 @@
+![knight_photobash_practice_by_lovetina0726_dcnigc1-414w-2x](https://github.com/user-attachments/assets/4a211593-ce4f-4da8-9e7c-88850c7ad287)
+
 # Instructions to use with Containerization-Model:
 
 Just add a [Dockerfile](https://docs.docker.com/engine/reference/builder/) to the project's root directory using [base image](https://docs.docker.com/build/building/base-images/) that has the [JRE](https://en.wikipedia.org/wiki/Java_(software_platform)#Java_Runtime_Environment) from [OpenJDK](https://en.wikipedia.org/wiki/OpenJDK).
