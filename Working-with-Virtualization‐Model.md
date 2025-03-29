@@ -16,7 +16,7 @@
 
 ### Local profile: 
 
-Run `profiling-1.0.jar` via command prompt using this command: `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
@@ -45,7 +45,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ### Testing profile:
 
-Run `profiling-1.0.jar` via command prompt using this command: `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
@@ -74,7 +74,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ### Production profile:
 
-Run `profiling-1.0.jar` via command prompt using this command: `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
