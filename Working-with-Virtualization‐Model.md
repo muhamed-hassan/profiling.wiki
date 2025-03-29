@@ -5,7 +5,7 @@
 ### Deployable package => profiling-1.0.jar
 
 * To generate the deployable package [packageName.jar] you need to run: 
-  - Navigate to project's folder
+  - Navigate to project's root directory
   - Package the application via maven `mvn clean package`
   - Navigate to `target` folder to get the packaged application
 
