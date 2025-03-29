@@ -6,9 +6,7 @@
 
 * To generate the deployable package [packageName.jar] you need to run: 
   - Navigate to project's folder
-  - Package the application via maven using any of the below options:
-    - [Maven Wrapper](https://maven.apache.org/wrapper/) => `./mvnw clean package`
-    - [Maven](https://en.wikipedia.org/wiki/Apache_Maven) => `mvn clean package`
+  - Package the application via maven `mvn clean package`
   - Navigate to `target` folder to get the packaged application
 
 ***
@@ -18,7 +16,7 @@
 
 ### Local profile: 
 
-Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using this command: `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
@@ -47,7 +45,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ### Testing profile:
 
-Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using this command: `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
@@ -76,7 +74,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ### Production profile:
 
-Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using this command: `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
