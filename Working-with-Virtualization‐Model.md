@@ -2,21 +2,21 @@
 
 # Instructions to use with Virtualization-Model:
 
-* You have to configure [JVM](https://en.wikipedia.org/wiki/Java_virtual_machine) options in the IDE `if you want` to launch the app using it. Finally launch the app using the [**`main()`**](https://github.com/muhamed-hassan/profiling/blob/master/src/main/java/com/poc/Launcher.java)
+### Deployable package => profiling-1.0.jar
 
-![image](https://user-images.githubusercontent.com/17825804/214268335-be370918-9811-4d0c-b5d8-47399ecd8f25.png)
-![image](https://user-images.githubusercontent.com/17825804/212466651-50978ab3-4e45-46b1-8fbc-fdd55e005744.png)
-
-* Deployable package => profiling-1.0.jar
-  - To generate the deployable package [packageName.jar] you need to run: 
+* To generate the deployable package [packageName.jar] you need to run: 
+  - Navigate to project's folder
+  - Package the application via maven using any of the below options:
     - [Maven Wrapper](https://maven.apache.org/wrapper/) => `./mvnw clean package`
     - [Maven](https://en.wikipedia.org/wiki/Apache_Maven) => `mvn clean package`
-  - Go (**[`CD -> Change Directory`](https://linuxcommand.org/lc3_man_pages/cdh.html)**) to `target` directory (folder), then switch to different profiles using the below mechanisms 
+  - Navigate to `target` folder to get the packaged application
 
 ***
 ***
 
-# Local profile: 
+# Switch to different profiles using the below mechanisms:
+
+### Local profile: 
 
 Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
 
@@ -45,7 +45,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ***
 
-# Testing profile:
+### Testing profile:
 
 Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
 
@@ -74,7 +74,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ***
 
-# Production profile:
+### Production profile:
 
 Run `profiling-1.0.jar` via terminal using this command: `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
 
