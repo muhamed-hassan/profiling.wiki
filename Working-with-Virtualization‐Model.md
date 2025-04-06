@@ -38,7 +38,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 < Content-Type: application/json;charset=UTF-8
 < Transfer-Encoding: chunked
 < Date: Sat, 14 Jan 2023 09:51:48 GMT
-< {"activeProfile":"local","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://localhost:<DB_PORT>/<DB_NAME>"}
+< {"activeProfile":"local","activeDbUrl":"jdbc:mysql://localhost:<DB_PORT>/<DB_NAME>"}
 ```
 
 ***
@@ -67,7 +67,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 < Content-Type: application/json;charset=UTF-8
 < Transfer-Encoding: chunked
 < Date: Sat, 14 Jan 2023 09:52:55 GMT
-< {"activeProfile":"testing","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
+< {"activeProfile":"testing","activeDbUrl":"jdbc:mysql://<DNS_OF_TESTING_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
 ```
 
 ***
@@ -96,7 +96,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 < Content-Type: application/json;charset=UTF-8
 < Transfer-Encoding: chunked
 < Date: Sat, 14 Jan 2023 09:53:47 GMT
-< {"activeProfile":"production","activeDbUrl":"jdbc:<DB_PRODUCT_NAME>://<DNS_OF_PRODUCTION_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
+< {"activeProfile":"production","activeDbUrl":"jdbc:mysql://<DNS_OF_PRODUCTION_HOST_SERVER>:<DB_PORT>/<DB_NAME>"}
 ```
 
 ***
