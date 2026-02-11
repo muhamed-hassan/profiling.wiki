@@ -20,13 +20,13 @@ Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.ac
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/resources
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/db-profiles
 ```
 
 > **Endpoint response example:** 
 
 ```
-> GET /resources HTTP/1.1
+> GET /db-profiles HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
 > Accept: application/json
@@ -49,13 +49,13 @@ Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.ac
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/resources
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/db-profiles
 ```
 
 > **Endpoint response example:** 
 
 ```
-> GET /resources HTTP/1.1
+> GET /db-profiles HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
 > Accept: application/json
@@ -78,13 +78,13 @@ Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.ac
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/resources
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/db-profiles
 ```
 
 > **Endpoint response example:** 
 
 ```
-> GET /resources HTTP/1.1
+> GET /db-profiles HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
 > Accept: application/json
