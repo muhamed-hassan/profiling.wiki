@@ -4,10 +4,9 @@
 
 ### Deployable package => profiling-1.0.jar
 
-* To generate the deployable package [packageName.jar] you need to run: 
+* To generate the deployable package [packageName.jar]: 
   - Navigate to project's root directory
   - Package the application via maven `mvn clean package`
-  - Navigate to `target` folder to get the packaged application
 
 ***
 ***
@@ -16,18 +15,18 @@
 
 ### Local profile: 
 
-Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=local profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=local target\profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/resources
 ```
 
 > **Endpoint response example:** 
 
 ```
-> GET /v1/resources HTTP/1.1
+> GET /resources HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
 > Accept: application/json
@@ -45,18 +44,18 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ### Testing profile:
 
-Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=testing profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=testing target\profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/resources
 ```
 
 > **Endpoint response example:** 
 
 ```
-> GET /v1/resources HTTP/1.1
+> GET /resources HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
 > Accept: application/json
@@ -74,18 +73,18 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ### Production profile:
 
-Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=production profiling-1.0.jar`
+Run `profiling-1.0.jar` via command prompt using `java -jar -Dspring.profiles.active=production target\profiling-1.0.jar`
 
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/resources
 ```
 
 > **Endpoint response example:** 
 
 ```
-> GET /v1/resources HTTP/1.1
+> GET /resources HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
 > Accept: application/json
